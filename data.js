@@ -7,10 +7,10 @@ const world = {
 
   // OUR PHOTOS
   memories: [
-    { photo: "assets/us1.jpg", title: "The first star", note: "do you remember this photo babyy?? Yehh kitna achanak click hui thi yrrr mtlb apka ese achank se diwali wale din sidha video call ajana ohh my Goodd maii itta jyda khus tha na usdin babyy us wakt ki yrrr meri jaanu ne mujhe video call kiya hai aaj ke din awwwwh mine babyyy, like apn sath na hote hue bhi sath the us wakt only becoz of you mine love🫠❤️🫂" },
-    { photo: "assets/us2.jpg", title: "The silly one", note: "babyy yee anshika vese dost to achii hai yrr apni haal fatak see itti pyari random candid pics le leti hai usdin bhi jb aapka photo shoot chl rha tha or mai apko guide kr rha tha usne itte sari photos le li thii apni achank or fir apne kha ki chalo ek ache se le hi lete haiii awwwh babyy❤️😚🫶" },
-    { photo: "assets/us3.jpg", title: "The quiet one", note: "yrr babyy usdin naa mai bas blush kra jarha tha yrr jab aap itte pyar se mera hath hold kri Hui thii, itta proud feel hota haina babyy jab mujhe itte pyar se hold krti ho awwh mera cuteu bachaa🥺🫠❤️" },
-    { photo: "assets/us4.jpg", title: "My favourite", note: "babyy you know what this Is one of my fav pic of us jaanuu, ye ek dreamy pic hai apni babyy jo itti pyari aai hai, kittne pyare lgte haina apn sath mai🫠❤️" }
+    { photo: "us1.jpg", title: "The first star", note: "do you remember this photo babyy?? Yehh kitna achanak click hui thi yrrr mtlb apka ese achank se diwali wale din sidha video call ajana ohh my Goodd maii itta jyda khus tha na usdin babyy us wakt ki yrrr meri jaanu ne mujhe video call kiya hai aaj ke din awwwwh mine babyyy, like apn sath na hote hue bhi sath the us wakt only becoz of you mine love🫠❤️🫂" },
+    { photo: "us2.jpg", title: "The silly one", note: "babyy yee anshika vese dost to achii hai yrr apni haal fatak see itti pyari random candid pics le leti hai usdin bhi jb aapka photo shoot chl rha tha or mai apko guide kr rha tha usne itte sari photos le li thii apni achank or fir apne kha ki chalo ek ache se le hi lete haiii awwwh babyy❤️😚🫶" },
+    { photo: "us3.jpg", title: "The quiet one", note: "yrr babyy usdin naa mai bas blush kra jarha tha yrr jab aap itte pyar se mera hath hold kri Hui thii, itta proud feel hota haina babyy jab mujhe itte pyar se hold krti ho awwh mera cuteu bachaa🥺🫠❤️" },
+    { photo: "us4.jpg", title: "My favourite", note: "babyy you know what this Is one of my fav pic of us jaanuu, ye ek dreamy pic hai apni babyy jo itti pyari aai hai, kittne pyare lgte haina apn sath mai🫠❤️" }
   ],
 
   // THINGS I LOVE ABOUT HER
@@ -128,8 +128,8 @@ Yours Ansh ❤️`,
 
   // FINAL MESSAGE
   finalMessage: "Stay in my little world. It was never much without you in it.",
-  finalPhoto: "assets/us-final.jpg",
+  finalPhoto: "us-final.jpg",
 
   // MUSIC
-  music: "assets/music.mp3"
+  music: "music.mp3"
 };

@@ -34,13 +34,13 @@ document.addEventListener('visibilitychange', () => document.hidden && on && pla
 
 $('tap').onclick = () => { $('tap').hidden = $('hi').hidden = true; $('made').hidden = false; $('music').hidden = false; play(true); };
 $('enter').onclick = () => { $('enter').onclick = null; $('door').classList.add('open'); setTimeout(next, 1900); };
-new Image().src = 'assets/nokitty.png';
+new Image().src = 'nokitty.png';
 let waiting = false, noes = 0;
 $('nope').onclick = () => {
   if (waiting || !$('enter').onclick) return;
   waiting = true;
   setTimeout(() => {
-    const cat = el('img','gunpop'); cat.src = 'assets/nokitty.png'; cat.alt = 'offended kitten';
+    const cat = el('img','gunpop'); cat.src = 'nokitty.png'; cat.alt = 'offended kitten';
     const o = overlay(cat, el('h1','',noes ? 'Again?? 👀' : 'Nice try. 😭'));
     o.querySelector('button').textContent = 'Okay okay 🥺';
     o.then = () => { waiting = false; noes++; $('nope').style.translate = noes % 2 ? '0 8px' : '0 0'; };
